@@ -1,0 +1,18 @@
+Điều kiện giá
+
+Developer dùng PriceLessThan → chỉ lấy sản phẩm có giá nhỏ hơn mức nhập vào.
+
+Quy tắc yêu cầu: sản phẩm có giá nhỏ hơn hoặc bằng (<=).
+
+Hậu quả: sản phẩm có giá đúng bằng mức giá tối đa sẽ bị loại bỏ khỏi kết quả.
+
+
+
+
+Điều kiện tồn kho
+
+Method hiện tại không lọc theo stockQuantity > 0.
+
+Quy tắc yêu cầu: chỉ trả về sản phẩm còn hàng.
+
+Hậu quả: sản phẩm hết hàng vẫn xuất hiện trong kết quả.
